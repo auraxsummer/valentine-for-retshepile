@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hey Retshepile ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            width: 360px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            color: #e63946;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border-radius: 25px;
+            border: none;
+            font-size: 14px;
+            cursor: pointer;
+            margin: 5px;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .yes {
+            background: #e63946;
+            color: white;
+        }
+
+        .no {
+            background: #f1f1f1;
+            color: #333;
+        }
+
+        .message {
+            margin-top: 20px;
+            font-weight: 600;
+            color: #e63946;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Retshepile 🌹</h1>
+    <p>
+        So… I’ve been thinking.<br><br>
+        Life is better when I’m with you.  
+        I laugh more, I feel safer, and everything just makes more sense.
+        <br><br>
+        This is me, asking you <properly class=""></properly> 💖
+    </p>
+
+    <h2>Will you be my Valentine?</h2>
+
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">Yes, obviously 😌</button>
+        <button class="no" onclick="sayNo()">Let me think 👀</button>
+    </div>
+
+    <div class="message" id="message"></div>
+</div>
+
+<script>
+    function sayYes() {
+        document.getElementById("message").innerHTML =
+            "Best decision you’ve made all year 💘<br>See you on Valentine’s Day, my love.";
+    }
+
+    function sayNo() {
+        document.getElementById("message").innerHTML =
+            "That button was just for decoration 😏<br>Try again, nana.";
+    }
+</script>
+
+</body>
+</html>
